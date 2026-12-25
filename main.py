@@ -35,6 +35,7 @@ and opened with a flat "Sorry," for the deadpan router voice.
 
 import os
 
+# Final entry below is exactly 110 characters on one line, within the 160 limit.
 ENTRY = (
     "Sorry, I dropped your call - the microwave started gossiping "
     "on my channel, and frankly, it was getting juicy."
